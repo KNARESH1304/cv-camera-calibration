@@ -1,0 +1,48 @@
+REAL-WORLD OBJECT MEASUREMENT – RESULTS
+======================================
+
+Object Used:
+-------------
+Large travel mug / tall cylindrical tumbler
+
+Experimental Setup:
+-------------------
+Camera              : Smartphone camera
+Measurement Method  : Perspective projection using calibrated camera parameters
+Distance (Z)        : 2.0 meters
+Focal Length fx     : 914.42 pixels
+Focal Length fy     : 915.51 pixels
+Measurement Method  : Manual point selection (left, right, top, bottom)
+
+Measured Pixel Dimensions:
+--------------------------
+Pixel Width  : 144 pixels
+Pixel Height : 155 pixels
+
+Computed Real-World Dimensions (from script):
+---------------------------------------------
+Measured Width  : 0.31495 meters (31.50 cm)
+Measured Height : 0.33861 meters (33.86 cm)
+
+Actual Real-World Dimensions (Ground Truth):
+--------------------------------------------
+Actual Width (Cup Diameter) : 0.305 meters (30.5 cm)
+Actual Height (Cup Height)  : 0.330 meters (33.0 cm)
+
+Difference Between Measured and Actual Dimensions:
+--------------------------------------------------
+Width Difference  = |0.31495 − 0.305| = 0.00995 meters
+Height Difference = |0.33861 − 0.330| = 0.00861 meters
+
+Percentage Error:
+-----------------
+Width Error  = (0.00995 / 0.305) × 100 = 3.26 %
+Height Error = (0.00861 / 0.330) × 100 = 2.61 %
+
+Observations:
+-------------
+1. The measured dimensions closely match the actual real-world dimensions.
+2. The percentage error is below 5%, indicating good measurement accuracy.
+3. Minor discrepancies are attributed to:
+   - Manual mouse-click precision
+   - Small vari
